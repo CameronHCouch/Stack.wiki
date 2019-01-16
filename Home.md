@@ -3,4 +3,4 @@ Welcome to the Stack wiki!
 # Stack Design Documents
 
 + [MVP List](mvp-list)
-+ [Database Schema](schema)
++ [Database Schema](Schema)
