@@ -34,6 +34,8 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `name`            | string    | not null                       |
+| `description`     | string    | not null                       |
+| `img_url`         | string    | not null                       |
 | `dm?`             | boolean   | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
