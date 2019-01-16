@@ -23,7 +23,7 @@ Stack, a Slack clone, is a workplace messaging app that allows teams to communic
 ### 5. Direct Message (DM) (01/29/2019, 1 day)
   + Users can open a private message with another member of the current channel
   + Only these two users can see messages in DM
-  + Users can have many DMs, selecting which the wish to currently see
+  + Users can have many DMs and can switch between them
 
 ### 6. Teams or multi-person DM (01/30/2019, 1 day)
   + DMs can now have more than two participants
