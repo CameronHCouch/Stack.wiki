@@ -4,7 +4,7 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null, indexed         |
+| `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
 | `img_url`         | string    | not null                  |
 | `password_digest` | string    | not null                  |
