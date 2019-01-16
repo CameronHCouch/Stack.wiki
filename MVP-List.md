@@ -27,6 +27,6 @@ Stack, a Slack clone, is a workplace messaging app that allows teams to communic
 
 ### 6. Teams or multi-person DM (01/30/2019, 1 day)
   + DMs can now have more than two participants
-  + members can be added to or removed from DM
+  + Participants can be added to or removed from DM
 
 ### 7. Production README (01/31/2019, 0.5 days)
