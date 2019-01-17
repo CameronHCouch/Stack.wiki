@@ -58,14 +58,14 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `member_id`          | integer   | not null, foreign key, indexed |
-| `workspace_id`       | integer   | not null, foreign key, indexed |
-| `channel_id`         | integer   | not null, foreign key, indexed |
+| `subscribable_id`    | integer   | not null, foreign key, indexed |
+| `subscribable_type`  | string    | not null, indexed              |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ indexed on [workspace_id, channel_id], unique: true
-+ indexed on [member_id, channel_id], unique: true
-+ indexed on [workspace_id, member_id], unique: true
++ indexed on [subscribable_id, subscribable_type, member_id], unique: true
++ indexed on member_id
++ subscribable_id and subscribable_type are a polymorphic association
 * belongs_to :user, as `member_id`
 * belongs_to :channel, as `channel_id`
 * belongs_to :workspace, as `workspace_id`
