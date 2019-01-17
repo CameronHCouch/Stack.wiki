@@ -15,10 +15,10 @@
 + indexed on username, unique: true
 + indexed on email, unique: true
 + indexed on session_token, unique: true
-+ has_many :messages
-+ has_many :channels, through subscriptions
-+ has_many :subscriptions
-+ has_many :workspace_memberships, through subscriptions
+++ has_many :messages
+++ has_many :channels, through subscriptions
+++ has_many :subscriptions
+++ has_many :workspace_memberships, through subscriptions
   
 ## `messages`
 | column name          | data type | details                        |
