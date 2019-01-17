@@ -4,11 +4,11 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null                  |
-| `email`           | string    | not null                  |
+| `username`        | string    | not null, indexed         |
+| `email`           | string    | not null, indexed         |
 | `img_url`         | string    | not null, w/ default(s)   |
 | `password_digest` | string    | not null                  |
-| `session_token`   | string    | not null                  |
+| `session_token`   | string    | not null, indexed         |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -25,8 +25,8 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, foreign key          |
-| `channel_id`         | integer   | not null, foreign key          |
+| `author_id`          | integer   | not null, indexed, foreign key |
+| `channel_id`         | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -43,7 +43,7 @@
 | `description`     | string    | not null                       |
 | `img_url`         | string    | not null, w/ default(s)        |
 | `is_dm`           | boolean   | not null, default false        |
-| `workspace_id`    | integer   | not null, foreign_key          |
+| `workspace_id`    | integer   | not null, indexed, foreign_key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -57,9 +57,9 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `member_id`          | integer   | not null, foreign key          |
-| `workspace_id`       | integer   | not null, foreign key          |
-| `channel_id`         | integer   | not null, foreign key          |
+| `member_id`          | integer   | not null, foreign key, indexed |
+| `workspace_id`       | integer   | not null, foreign key, indexed |
+| `channel_id`         | integer   | not null, foreign key, indexed |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
