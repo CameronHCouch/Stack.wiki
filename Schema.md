@@ -32,7 +32,6 @@
 
 + indexed on author_id
 + indexed on channel_id
-+ indexed on [author_id, channel_id], unique: true
 + belongs_to :user, as `author_id`
 + belongs_to :channel, as `channel_id
   
