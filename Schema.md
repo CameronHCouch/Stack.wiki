@@ -76,7 +76,6 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `name`            | string    | not null                       |
-| `description`     | string    | not null                       |
 | `img_url`         | string    | not null, w/ default(s)        |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
