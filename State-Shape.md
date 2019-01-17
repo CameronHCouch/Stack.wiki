@@ -6,22 +6,22 @@
         id: 24,
         username: "stack_master_flex",
         img_url: "https://i.imgur.com/vDhnBJU.gif",
-        workspace_ids: [1,2],
-        channel_ids: [1]
+        workspaceIds: [1,2],
+        channelIds: [1]
       },
       42: {
         id: 42,
         username: "how_many_roads",
         imgUrl: "https://i.imgur.com/RMx8Xsz.gif",
-        workspace_ids: [1,2],
-        channel_ids: [1,2]
+        workspaceIds: [1,2],
+        channelIds: [1,2]
       },
       4: {
         id: 4,
         username: "some_kinda_reference",
         img_url: "https://i.imgur.com/vDhnBJU.gif",
-        workspace_ids: [1],
-        channel_ids: [2]
+        workspaceIds: [1],
+        channelIds: [2]
       }
     },
     messages: {
@@ -63,7 +63,7 @@
         description: "Celebrating the release of Stack!",
         img_url: "https://i.imgur.com/vDhnBJU.gif",
         is_dm: false,
-        workspace_id: 1,
+        workspaceId: 1,
       },
       2: {
         id: 2,
@@ -71,7 +71,7 @@
         description: "The real party is here tho",
         img_url: "https://i.imgur.com/vDhnBJU.gif",
         is_dm: true,
-        workspace_id: 1,
+        workspaceId: 1,
       }
     },
     workspaces: {
@@ -92,7 +92,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    not-permitted: ["You don't have access to this channel."]
+    notPermitted: ["You don't have access to this channel."]
   },
   session: { currentUserId: 24 }
 }
