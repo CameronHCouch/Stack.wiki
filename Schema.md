@@ -63,7 +63,6 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ indexed on member_id
 + indexed on workspace_id
 + indexed on channel_id
 + indexed on [member_id, channel_id], unique: true
