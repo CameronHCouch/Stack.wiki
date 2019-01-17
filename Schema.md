@@ -66,6 +66,8 @@
 + indexed on member_id
 + indexed on workspace_id
 + indexed on channel_id
++ indexed on [member_id, channel_id], unique: true
++ indexed on [member_id, workspace_id], unique: true
 + belongs_to :user, as `member_id`
 + belongs_to :channel, as `channel_id`
 + belongs_to :workspace, as `workspace_id`
