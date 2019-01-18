@@ -12,7 +12,7 @@ Splash Page will have
     + `Footer`
 
 
-The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
+The following routes, defined in `App`, will render components.
 
 + `/`
   + `Splash`
@@ -23,15 +23,12 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `SessionForm`
   + `SearchForm`
 + `/messages/:channel_id`
-  + `Chatroom`
-+ `/messages/:channel_id/details` -- for Channels
-  + `Chatroom`
-    + `Channel Details` --> dropdown buttons to show 'Details', 'Highlights', 'Pinned Items', 'Members'
-+ `/messages/:channel_id/details` -- for DMs
-  + `Chatroom`
-    + `Conversation Details`
+  + `Chatbox`
++ `/messages/:channel_id/details` -- for _Channels_ & DMs
+  + `Chatbox`
+    + `Channel Details` --> dropdown buttons to show '_Channel Details_', '_Highlights_', 'Pinned Items', 'Members'
 + `/messages/:channel_id/team/:member_id`
-  + `Chatroom`
+  + `Chatbox`
     + `User Info` --> can click thru to `Edit Profile`
 
 --- Bonus?
@@ -51,4 +48,4 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `Email Code Authorization`
 
 + `/threads`
-  + Threads/Conversations
+  + `Threads`
