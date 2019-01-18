@@ -7,21 +7,18 @@
         username: "stack_master_flex",
         img_url: "https://i.imgur.com/vDhnBJU.gif",
         workspaceIds: [1,2],
-        channelIds: [1]
+        channelIds: [1],
+        dmChannelIds: [],
       },
       42: {
         id: 42,
         username: "how_many_roads",
         imgUrl: "https://i.imgur.com/RMx8Xsz.gif",
-        workspaceIds: [1,2],
-        channelIds: [1,2]
       },
       4: {
         id: 4,
         username: "some_kinda_reference",
         img_url: "https://i.imgur.com/vDhnBJU.gif",
-        workspaceIds: [1],
-        channelIds: [2]
       }
     },
     messages: {
@@ -64,6 +61,8 @@
         img_url: "https://i.imgur.com/vDhnBJU.gif",
         is_dm: false,
         workspaceId: 1,
+        userIds:[4, 24, 42],
+        messageIds: [10, 11],
       },
       2: {
         id: 2,
@@ -72,6 +71,8 @@
         img_url: "https://i.imgur.com/vDhnBJU.gif",
         is_dm: true,
         workspaceId: 1,
+        userIds:[4, 42],
+        messageIds: [12, 13],
       }
     },
     workspaces: {
@@ -79,16 +80,18 @@
         id: 1,
         name: "Stack DevTeam",
         img_url: "https://i.imgur.com/vDhnBJU.gif",
+        channels: [1, 2],
       },
       2: {
         id: 2,
         name: "Stack Fans, Friends, and Family",
         img_url: "https://i.imgur.com/vDhnBJU.gif",
+        channels: [],
       }
     }
   },
   ui: {
-    loading: ["Customizeable loading messages"]
+    loading: ["Customizable loading messages"]
   },
   errors: {
     login: ["Incorrect username/password combination"],
