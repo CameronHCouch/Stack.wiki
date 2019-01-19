@@ -23,11 +23,14 @@ The following routes, defined in `App`, will render components.
   + `SessionForm`
   + `SearchForm`
 + `/messages/:channel_id`
+  + `ChatboxSidebar`
   + `Chatbox`
 + `/messages/:channel_id/details` -- for _Channels_ & DMs
+  + `ChatboxSidebar`
   + `Chatbox`
     + `Channel Details` --> dropdown buttons to show '_Channel Details_', '_Highlights_', 'Pinned Items', 'Members'
 + `/messages/:channel_id/team/:member_id`
+  + `ChatboxSidebar`
   + `Chatbox`
     + `User Info` --> can click thru to `Edit Profile`
 
