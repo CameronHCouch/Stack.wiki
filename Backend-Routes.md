@@ -27,6 +27,4 @@
 + `PATCH /api/channels/:id` - edit a channel
 
 ### `messages`
-+ `GET /api/messages` - returns all messages for current_channel (filtered by date?)
-  + May not be necessary with WebSockets?
-+ `POST /api/messages` - creates a message
++ `GET /api/channels/:id/messages` - returns all messages for current_channel (filtered by date?)
