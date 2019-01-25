@@ -97,6 +97,6 @@
     login: ["Incorrect username/password combination"],
     notPermitted: ["You don't have access to this channel."]
   },
-  session: { currentUserId: 24 }
+  session: { currentUserId }
 }
 ```
