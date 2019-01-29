@@ -4,12 +4,14 @@ Stack, a Slack clone, is a workplace messaging app that allows teams to communic
 
 ### 1. Hosting on Heroku (01/22/2019)
 
-### 2. New account creation, login, and guest/demo login (01/23/2019, 2 days) _Done: 1/25_
+### 2. New account creation, login, and guest/demo login (01/23/2019, 2 days) 
+_Done: 1/25_
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
   + Users can't chat without logging in
 
-### 3. Channels (01/25/2019, 2 days)
+### 3. Channels (01/25/2019, 2 days) 
+_Done: 1/29 (excl. joining and inviting)_
   + Users can create, edit, and join channels
   + Only members of a channel can view messages belonging to that channel
   + Users can be invited to and invite others to channel
