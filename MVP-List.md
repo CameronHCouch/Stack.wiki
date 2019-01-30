@@ -18,6 +18,7 @@ _Done: 1/29 (excl. joining and inviting)_
   + Users can switch between channels
 
 ### 4. Messages/Live Chat (01/27/2019, 2 days)
+_Done: 1/29_
   + Users can create and read chat messages
   + Messages are received instantly once sent by any user
   + Users can view all messages
