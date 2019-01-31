@@ -12,6 +12,7 @@ _Done: 1/25_
 
 ### 3. Channels (01/25/2019, 2 days) 
 _Done: 1/29 (excl. joining and inviting)_
+_(inviting done 1/31)_
   + Users can create, edit, and join channels
   + Only members of a channel can view messages belonging to that channel
   + Users can be invited to and invite others to channel
