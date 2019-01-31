@@ -24,6 +24,7 @@ _Done: 1/29_
   + Users can view all messages
 
 ### 5. Direct Message (DM) (01/29/2019, 1 day)
+_Done: 1/31_
   + Users can open a private message with another member of the current channel
   + Only these two users can see messages in DM
   + Users can have many DMs and can switch between them
