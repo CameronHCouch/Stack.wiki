@@ -31,7 +31,14 @@ _Done: 1/31_
   + Users can have many DMs and can switch between them
 
 ### 6. Teams or multi-person DM (01/30/2019, 1 day)
+_Done: 1/31_
   + DMs can now have more than two participants
   + Participants can be added to or removed from DM
 
 ### 7. Production README (01/31/2019, 0.5 days)
+
+**To Do**
+* Show number of users per Channel, not # of users per Workspace
+* Add channel search + join feature
+* Add user search feature
+* Allow users to edit their profiles & upload custom avatars
