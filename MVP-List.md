@@ -35,10 +35,10 @@ _Done: 1/31_
   + DMs can now have more than two participants
   + Participants can be added to or removed from DM
 
-### 7. Production README (01/31/2019, 0.5 days)
+### 7. Production README (02/01/2019, 0.5 days)
+_Done: 2/1_
 
-
-## Bonus:
+## Future Directions:
 * Show number of users per Channel, not # of users per Workspace
 * Add channel search + join feature
 * Add user search feature
