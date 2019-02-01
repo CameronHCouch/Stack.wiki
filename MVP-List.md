@@ -37,7 +37,8 @@ _Done: 1/31_
 
 ### 7. Production README (01/31/2019, 0.5 days)
 
-**To Do**
+
+## Bonus:
 * Show number of users per Channel, not # of users per Workspace
 * Add channel search + join feature
 * Add user search feature
