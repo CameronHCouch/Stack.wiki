@@ -3,6 +3,7 @@
 Stack, a Slack clone, is a workplace messaging app that allows teams to communicate quickly and effectively. 
 
 ### 1. Hosting on Heroku (01/22/2019)
+_Done: 1/22_
 
 ### 2. New account creation, login, and guest/demo login (01/23/2019, 2 days) 
 _Done: 1/25_
