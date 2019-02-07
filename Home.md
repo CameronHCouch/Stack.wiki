@@ -1,6 +1,6 @@
 Welcome to the Stack wiki!
 
-[Visit Stack](https://couch-stack.herokuapp.com/#/)
+[Visit Stack](http://www.stack-app.co/#/)
 
 # Stack Design Documents
 
