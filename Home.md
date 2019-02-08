@@ -1,6 +1,6 @@
 Welcome to the Stack wiki!
 
-[Visit Stack](http://www.stack-app.co/#/)
+[Visit Stack](http://www.stack-app.com/#/)
 
 # Stack Design Documents
 
